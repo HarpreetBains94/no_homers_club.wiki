@@ -14,3 +14,4 @@ For an image to qualify as containing Homer it must clearly contain a minimum of
 These traits cause an image containing Homer to be disqualified:
 - The Homer has a full head of hair
 - The Homer is not Homer Simpson
+- The image is between two animation frames
